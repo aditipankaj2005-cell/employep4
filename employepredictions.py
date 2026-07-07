@@ -32,7 +32,8 @@ st.set_page_config(
 )
 
 st.title("👨‍💼 Employee Retention Prediction")
-st.write("Predict whether an employee is likely to leave the company.")
+st.write("Predict whether an employee is likely to leave the company.
+        PROJECT made by Aditi Srivastava with roll no.2401221550005")
 
 # -------------------------------
 # Load Dataset
